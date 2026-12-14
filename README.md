@@ -21,5 +21,7 @@ make update-hooks  # bump hook revs older than 7 days
 - Windows needs Developer Mode (or an elevated shell) to create symlinks.
 - VS Code edits `settings.json` and `keybindings.json` through the link when settings change in the
   UI; those edits show up as repo diffs.
+- Turn VS Code Settings Sync off: it merges its cloud copy into the linked files and reinstalls
+  extensions removed from the list.
 - Not synced: `globalStorage/`, `workspaceStorage/`, `History/`, and anything VS Code
   Settings Sync manages.

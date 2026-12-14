@@ -105,6 +105,8 @@ id = "mbake-format"
 
 [[repos.hooks]]
 id = "mbake-validate"
+# rich crashes writing to a cp1252 Windows console
+env = { PYTHONUTF8 = "1" }
 
 [[repos]]
 repo = "https://github.com/checkmake/checkmake"
